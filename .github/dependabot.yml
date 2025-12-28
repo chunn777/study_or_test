@@ -1,0 +1,83 @@
+# Dependabot configuration for automated dependency updates
+# Uncomment the relevant ecosystem section when you add dependencies
+
+version: 2
+updates:
+  # # For Node.js/npm projects
+  # - package-ecosystem: "npm"
+  #   directory: "/"
+  #   schedule:
+  #     interval: "weekly"
+  #     day: "monday"
+  #   open-pull-requests-limit: 10
+  #   reviewers:
+  #     - "chunn777"
+  #   assignees:
+  #     - "chunn777"
+  #   commit-message:
+  #     prefix: "npm"
+  #     include: "scope"
+  #   labels:
+  #     - "dependencies"
+  #     - "npm"
+  #   ignore:
+  #     # Ignore major version updates for specific packages if needed
+  #     # - dependency-name: "package-name"
+  #     #   update-types: ["version-update:semver-major"]
+
+  # # For Python/pip projects
+  # - package-ecosystem: "pip"
+  #   directory: "/"
+  #   schedule:
+  #     interval: "weekly"
+  #   open-pull-requests-limit: 10
+  #   reviewers:
+  #     - "chunn777"
+  #   labels:
+  #     - "dependencies"
+  #     - "python"
+
+  # # For Docker
+  # - package-ecosystem: "docker"
+  #   directory: "/"
+  #   schedule:
+  #     interval: "weekly"
+  #   labels:
+  #     - "dependencies"
+  #     - "docker"
+
+  # # For GitHub Actions
+  # - package-ecosystem: "github-actions"
+  #   directory: "/"
+  #   schedule:
+  #     interval: "weekly"
+  #   labels:
+  #     - "dependencies"
+  #     - "github-actions"
+
+  # # For Go modules
+  # - package-ecosystem: "gomod"
+  #   directory: "/"
+  #   schedule:
+  #     interval: "weekly"
+  #   labels:
+  #     - "dependencies"
+  #     - "go"
+
+  # # For Ruby bundler
+  # - package-ecosystem: "bundler"
+  #   directory: "/"
+  #   schedule:
+  #     interval: "weekly"
+  #   labels:
+  #     - "dependencies"
+  #     - "ruby"
+
+  # # For Rust cargo
+  # - package-ecosystem: "cargo"
+  #   directory: "/"
+  #   schedule:
+  #     interval: "weekly"
+  #   labels:
+  #     - "dependencies"
+  #     - "rust"
