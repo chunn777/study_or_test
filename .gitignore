@@ -1,0 +1,68 @@
+# Dependency Audit Reports
+npm-audit.json
+npm-audit-report.json
+depcheck-report.json
+pip-audit.json
+pip-audit-report.json
+safety-report.json
+pipdeptree-report.txt
+cargo-audit.json
+cargo-audit-report.json
+cargo-tree-shallow.txt
+cargo-tree-full.txt
+cargo-duplicates.txt
+cargo-udeps.txt
+cargo-licenses.json
+licenses.md
+licenses.json
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Rust
+target/
+Cargo.lock
+**/*.rs.bk
+
+# Go
+go.sum
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
